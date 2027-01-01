@@ -60,7 +60,7 @@ export default function Hero() {
         </p>
 
         <div className="hero-ctas">
-          <a href="#work" className="btn btn-lg">
+          <a href="#video" className="btn btn-lg">
             See the work
             <span className="btn-dot">
               <LuArrowRight />

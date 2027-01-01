@@ -13,19 +13,31 @@ const bangla = Hind_Siliguri({
 const description =
   'Web developer from Chattogram, Bangladesh. I build fast, clean websites with React and Next.js, and design the banners, posters and promo videos that go on them.';
 
+const preview = {
+  url: '/og.png',
+  width: 1200,
+  height: 630,
+  alt: 'Muhammad Sami, web developer from Chattogram, Bangladesh',
+};
+
 export const metadata = {
+  metadataBase: new URL('https://muhammad-sami-one.vercel.app'),
   title: 'Muhammad Sami | Web Developer, Chattogram',
   description,
   openGraph: {
     title: 'Muhammad Sami | Web Developer',
     description,
     type: 'website',
-    images: ['/work/shosthy.webp'],
+    images: [preview],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    images: [preview],
   },
 };
 
 export const viewport = {
-  themeColor: '#F6F3EC',
+  themeColor: '#191816',
 };
 
 export default function RootLayout({ children }) {
