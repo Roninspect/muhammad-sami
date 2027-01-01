@@ -7,7 +7,8 @@ const LINKS = [
   ['about', 'About'],
   ['skills', 'Skills'],
   ['experience', 'Experience'],
-  ['work', 'Work'],
+  ['video', 'Video'],
+  ['work', 'Web'],
   ['contact', 'Contact'],
 ];
 

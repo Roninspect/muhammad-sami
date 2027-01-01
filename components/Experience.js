@@ -5,8 +5,20 @@ import { LuArrowUpRight } from 'react-icons/lu';
 
 const ITEMS = [
   {
-    id: 'exp-shosthy',
-    title: 'Shosthy',
+    id: 'exp-video',
+    title: 'Video editing',
+    role: 'Editor and animator',
+    when: 'Ongoing',
+    link: ['youtube.com/@Cosmora-Zzz', 'https://www.youtube.com/@Cosmora-Zzz'],
+    points: [
+      'Run the YouTube channel @Cosmora-Zzz and edit and animate every video myself.',
+      'Edit promo videos and make motion graphics for campaigns.',
+    ],
+    tags: ['Animation', 'Promo videos', 'Motion graphics'],
+  },
+  {
+    id: 'exp-web',
+    title: 'Web development',
     role: 'Web Developer',
     when: '1+ year · Chattogram',
     link: ['shosthy.com', 'https://shosthy.com'],
@@ -19,31 +31,11 @@ const ITEMS = [
   },
   {
     id: 'exp-design',
-    title: 'Design & video',
+    title: 'Posters & banners',
     role: 'Visual designer',
     when: 'Alongside the web work',
-    points: [
-      'Design the visuals that go on the sites I build: offer banners and ad posters.',
-      'Edit promo videos and make motion graphics for campaigns.',
-    ],
-    tags: ['Offer banners', 'Ad posters', 'Promo videos', 'Motion graphics'],
-  },
-  {
-    id: 'exp-youtube',
-    title: 'YouTube · @Cosmora-Zzz',
-    role: 'Creator',
-    when: 'Ongoing',
-    link: ['youtube.com/@Cosmora-Zzz', 'https://www.youtube.com/@Cosmora-Zzz'],
-    points: ['Run the channel @Cosmora-Zzz and edit and animate every video myself.'],
-    tags: ['Video editing', 'Animation'],
-  },
-  {
-    id: 'exp-edu',
-    title: 'Sermon School and College',
-    role: 'Diploma in Computer Science',
-    when: 'Ongoing',
-    points: ['Studying computer science while working on live projects.'],
-    tags: ['Education'],
+    points: ['Design the visuals that go on the sites I build: offer banners and ad posters.'],
+    tags: ['Offer banners', 'Ad posters'],
   },
 ];
 
