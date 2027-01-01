@@ -25,5 +25,6 @@ This writes a static site to `out/`. Deploy it to Vercel, Netlify, or upload the
 - Page sections: `app/page.js`
 - Contact details and links: `lib/content.js`
 - Experience entries: `components/Experience.js`
+- Posters and videos: `POSTERS` and `VIDEOS` in `lib/content.js`
 - Styles: `app/globals.css`
 - Project screenshots: `public/work/`
