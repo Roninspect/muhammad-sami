@@ -32,6 +32,9 @@ import Experience from '@/components/Experience';
 import CountUp from '@/components/CountUp';
 import Clock from '@/components/Clock';
 import CopyButton from '@/components/CopyButton';
+import Posters from '@/components/Posters';
+import Video from '@/components/Video';
+import Year from '@/components/Year';
 import { EMAIL, MYSPEND, PHONE, PHONE_RAW, WHATSAPP, YOUTUBE } from '@/lib/content';
 
 const SKILLS = [
@@ -39,10 +42,10 @@ const SKILLS = [
     group: 'Frontend',
     items: [
       [SiReact, 'React', '#149eca'],
-      [SiNextdotjs, 'Next.js', '#000'],
+      [SiNextdotjs, 'Next.js', '#fff'],
       [SiJavascript, 'JavaScript', '#d6b300'],
       [SiHtml5, 'HTML', '#e34f26'],
-      [SiCss, 'CSS', '#663399'],
+      [SiCss, 'CSS', '#b48ae0'],
     ],
   },
   {
@@ -50,16 +53,16 @@ const SKILLS = [
     items: [
       [LuMonitorSmartphone, 'Responsive layouts'],
       [LuLayoutTemplate, 'UI design'],
-      [SiWordpress, 'WordPress', '#21759b'],
+      [SiWordpress, 'WordPress', '#55aed6'],
     ],
   },
   {
     group: 'Databases & hosting',
     items: [
-      [SiMysql, 'MySQL', '#00758f'],
+      [SiMysql, 'MySQL', '#33a9c4'],
       [SiSupabase, 'Supabase', '#3ecf8e'],
       [SiFirebase, 'Firebase', '#f5820d'],
-      [SiVercel, 'Vercel', '#000'],
+      [SiVercel, 'Vercel', '#fff'],
       [SiCpanel, 'cPanel', '#ff6c2c'],
     ],
   },
@@ -197,7 +200,7 @@ export default function Page() {
                 </h2>
               </div>
               <p className="rv" style={{ '--d': '160ms' }}>
-                I&rsquo;m a web developer from Chittagong with more than a year of hands-on work on{' '}
+                I&rsquo;m a web developer from Chattogram with more than a year of hands-on work on{' '}
                 <a href="https://shosthy.com" target="_blank" rel="noopener noreferrer" className="inline-link">
                   Shosthy
                 </a>
@@ -256,12 +259,15 @@ export default function Page() {
           </div>
         </section>
 
-        {/* Work */}
+        {/* Part 1: video editing */}
+        <Video />
+
+        {/* Part 2: web development */}
         <section id="work" className="section section-alt">
           <div className="wrap">
             <Reveal className="rv-head">
               <div className="rv">
-                <Label>Selected work</Label>
+                <Label>Part 2 · Web development</Label>
                 <h2 className="h2">Things I&rsquo;ve built</h2>
               </div>
             </Reveal>
@@ -379,6 +385,9 @@ export default function Page() {
           </div>
         </section>
 
+        {/* Posters & banners */}
+        <Posters />
+
         {/* Contact */}
         <section id="contact" className="section contact">
           <Reveal className="wrap contact-in">
@@ -418,7 +427,7 @@ export default function Page() {
             </div>
           </Reveal>
           <footer className="wrap foot">
-            <span>© {new Date().getFullYear()} Muhammad Sami</span>
+            <span>© <Year /> Muhammad Sami</span>
             <span>Designed and built by me with Next.js</span>
           </footer>
         </section>
