@@ -55,8 +55,8 @@ export default function Hero() {
         </h1>
 
         <p className="hero-sub">
-          Web developer building fast, clean websites with <b>React and Next.js</b>, and the{' '}
-          <b className="mark">banners and videos</b> that go on them.
+          <b className="mark">Video editor</b> and <b className="mark">web developer</b>. I&nbsp;make
+          videos and banners, and build fast, clean websites with <b>React and Next.js</b>.
         </p>
 
         <div className="hero-ctas">
